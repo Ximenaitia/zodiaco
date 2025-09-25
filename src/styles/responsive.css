@@ -1,0 +1,102 @@
+@media (max-width: 768px) {
+  .content {
+    flex-direction: column;
+  }
+  
+  .main-title {
+    font-size: 2.2rem;
+  }
+  
+  .container {
+    padding: 20px;
+    margin: 10px;
+  }
+  
+  .sign-title {
+    font-size: 1.8rem;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .sign-info {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .image-frame {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .form-container, .result-container {
+    padding: 25px;
+  }
+  
+  .crystal-ball {
+    width: 100px;
+    height: 100px;
+    top: -30px;
+    right: -30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .App {
+    padding: 10px;
+  }
+  
+  .main-title {
+    font-size: 1.8rem;
+  }
+  
+  .subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .container {
+    padding: 15px;
+  }
+  
+  .form-container, .result-container {
+    padding: 20px;
+  }
+  
+  .mystic-input, .mystic-button {
+    padding: 12px 15px;
+  }
+  
+  .image-frame {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .sign-title {
+    font-size: 1.5rem;
+  }
+  
+  .detail-item {
+    font-size: 1rem;
+  }
+  
+  .user-name {
+    font-size: 1.1rem;
+  }
+  
+  .sign-description {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 320px) {
+  .main-title {
+    font-size: 1.5rem;
+  }
+  
+  .container {
+    padding: 10px;
+  }
+  
+  .form-container, .result-container {
+    padding: 15px;
+  }
+}
